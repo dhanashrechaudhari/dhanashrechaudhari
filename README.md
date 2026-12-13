@@ -55,6 +55,7 @@ CI/CD Pipelines
 - LinkedIn: www.linkedin.com/in/dhanashri-chaudhari-b6abb7284 
 - Medium: https://medium.com/@chaudharidhanashri2603
 - Email: dhanashric647@gmail.com
+- Portfolio: https://dhanashrechaudhari.github.io
 
 ---
 
